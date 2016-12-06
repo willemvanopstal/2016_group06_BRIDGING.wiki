@@ -7,6 +7,8 @@ Therefore, the city council is considering the build of a new bridge connection.
 
 reconsidered
 
+![usecasediagram](https://lh5.googleusercontent.com/9WIhRu7Q-pgLUyy3J4I8fJeQBi4Pw5A1MlhuMT1bwcBW4OpkiDbIVBlEZCFE-7nEsXyWr2nal8gl8FM=w950-h923-rw)
+
 # Technical Use Case
 The decision is made in an interactive session with most of the stakeholders around the table. The system is handled by a trained urban planner with a minor background in GIS environments. The plugin will be running on a normal desktop pc or laptop (keyboard and mouse) in conjunction with a widely used GIS package.
 
@@ -19,8 +21,6 @@ The decision is made in an interactive session with most of the stakeholders aro
 * Ground types
 
 As stated earlier, the tool is used in an interactive session and is more of an assessing tool than a predictive tool. Meaning, the involved stakeholders make the decision on the initial location with their ‘human powers’ and the system assesses the different considerations afterwards. This way, the system really enhances the human thinking and yields the best results. There are simply more factors to the planning which a computer cannot solve.
-
-IMAGE
 
 The tool is interactive which allows the users to setup virtual bridges anywhere on an existing map of Rotterdam (or any other city). This is done using two mouse clicks (start and end) and the user can attach some basic properties to it. When satisfied, the user can add another bridge, assess this single scenario or compare all created scenarios.
 
