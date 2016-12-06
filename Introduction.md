@@ -1,5 +1,5 @@
-# **'Bridging'**
-**_Bridging the human mind and powerful computer algorithms_**
+> # **'Bridging'**
+> **_Bridging the human mind and powerful computer algorithms_**
 
 by:  
 _Willem van Opstal  
