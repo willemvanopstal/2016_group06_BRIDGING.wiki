@@ -9,7 +9,7 @@ reconsidered
 
 ![usecasediagram](https://lh5.googleusercontent.com/9WIhRu7Q-pgLUyy3J4I8fJeQBi4Pw5A1MlhuMT1bwcBW4OpkiDbIVBlEZCFE-7nEsXyWr2nal8gl8FM=w950-h923-rw)
 
-# Technical Use Case
+## Technical Use Case
 The decision is made in an interactive session with most of the stakeholders around the table. The system is handled by a trained urban planner with a minor background in GIS environments. The plugin will be running on a normal desktop pc or laptop (keyboard and mouse) in conjunction with a widely used GIS package.
 
 **Considerations**
