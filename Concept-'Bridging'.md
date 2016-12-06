@@ -6,11 +6,18 @@ Therefore, the city council is considering the build of a new bridge connection.
 
 ## Use Case
 
-reconsidered
+Rem Koolhaas has been appointed by the city council of Rotterdam to lead the entire connectivity project around the World Expo 2025. Rotterdam choose him for his background in Rotterdam, creativity and experience in large outstanding projects; exactly what they want for the World Expo. Although he delivers excellent work, he's also known for his little stubbornness. If it's to him, he'd just pick the prettiest place for a huge lightened bridge and put it there.  
+  
+And that's exactly why he has to work with different stakeholders from different scenes. A project this big involves a  lot of money which is intended as an investment for different purposes, and not solely as an art-project.
+
+
+
+
+
+## Technical Use Case
 
 ![usecasediagram](https://lh5.googleusercontent.com/9WIhRu7Q-pgLUyy3J4I8fJeQBi4Pw5A1MlhuMT1bwcBW4OpkiDbIVBlEZCFE-7nEsXyWr2nal8gl8FM=w950-h923-rw)
 
-## Technical Use Case
 The decision is made in an interactive session with most of the stakeholders around the table. The system is handled by a trained urban planner with a minor background in GIS environments. The plugin will be running on a normal desktop pc or laptop (keyboard and mouse) in conjunction with a widely used GIS package.
 
 **Considerations**
