@@ -1,1 +1,1 @@
-![](https://doc-08-as-docs.googleusercontent.com/docs/securesc/dnqbpelurf22ojo6cgr4jfohqjq6hqfv/eadupjr1dsku742tue9mg161i3ag3hrn/1481032800000/06220936406341541938/06220936406341541938/0B28xNdVeji9xa19mVlFTY0NhcXM?e=download&nonce=7ahm1u2ldttsc&user=06220936406341541938&hash=p01jv1435fs5327k3b2bk23h20qqjlc2)
+![Data Model Concept](https://lh3.googleusercontent.com/_jxSGg3PBjQCaoZVPeqrGLTJuLbWhXuuixW38krwZ-mbWOyyUQwwUTssKXoaEkqagkoPpgwv_WeWAWc=w2516-h1374-rw)
