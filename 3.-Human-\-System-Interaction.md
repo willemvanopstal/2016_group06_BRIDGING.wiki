@@ -4,7 +4,6 @@ The system is handled by a trained urban planner with a minor background in GIS 
 
 
 The tool is interactive which allows the users to setup virtual bridges anywhere on an existing map of Rotterdam (or any other city). This is done using two mouse clicks (start and end) and the user can attach some basic properties to it. When satisfied, the user can add another bridge, assess this single scenario or compare all created scenarios.
-
 ![usecasediagram](http://library.willemvanopstal.nl/wp-content/uploads/2016/12/UseCaseDiagram.png)
 
 
