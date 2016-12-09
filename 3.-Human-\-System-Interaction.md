@@ -1,6 +1,5 @@
 ## System Usability
 As stated earlier, the tool is used in an interactive session and is more of an assessing tool than a predictive tool. Meaning, the involved stakeholders make the decision on the initial location with their ‘human powers’ and the system assesses the different considerations afterwards. This way, the system really enhances the human thinking and yields the best results. There are simply more factors to the planning which a computer cannot solve.  
-
 The system is handled by a trained urban planner with a minor background in GIS environments. The tool will be running on a normal desktop PC or laptop (keyboard and mouse) in conjunction with a widely used GIS package. 
 
 ![usecasediagram](http://library.willemvanopstal.nl/wp-content/uploads/2016/12/UseCaseDiagram.png)
