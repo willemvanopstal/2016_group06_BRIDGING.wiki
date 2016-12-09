@@ -4,6 +4,10 @@ The city of Rotterdam is planning on hosting the World Expo 2025. For now, the c
   
 Therefore, the city council is considering the build of a new bridge connection. An urban planner is asked to come up with a few proposals for the location of this new bridge. In conjunction with the different stakeholders (also the creative designer of the bridge), this location is optimized and finally decided on.
 
+
+***
+
+
 ## Use Case
 
 Rem Koolhaas has been appointed by the city council of Rotterdam to lead the entire connectivity project around the World Expo 2025. Rotterdam choose him for his background in Rotterdam, creativity and experience in large outstanding projects; exactly what they want for the World Expo. Although he delivers excellent work, he's also known for his little stubbornness. If it's to him, he'd just pick the prettiest place for a huge lightened bridge and put it there.  
@@ -41,3 +45,7 @@ The three other considerations - heritage, creative opportunities and ground typ
 After the total comparison, the best scenario is pinpointed. Though, extensive civil engineering is yet to be done. Also because the start-and endpoints may actually not be at the right place or not all relevant aspects are incorporated.
 
 
+
+***
+
+***
