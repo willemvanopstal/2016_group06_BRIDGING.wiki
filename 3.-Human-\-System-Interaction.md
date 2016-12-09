@@ -3,17 +3,11 @@ As stated earlier, the tool is used in an interactive session and is more of an 
 The system is handled by a trained urban planner with a minor background in GIS environments. The tool will be running on a normal desktop PC or laptop (keyboard and mouse) in conjunction with a widely used GIS package. 
 
 
-As said in the concept, the tool is interactive which allows the users to setup virtual bridges anywhere on an existing map of Rotterdam (or any other city). This is done using two mouse clicks (start and end) and the user can attach some basic properties to it. When satisfied, the user can add another bridge, assess this single scenario or compare all created scenarios.
+The tool is interactive which allows the users to setup virtual bridges anywhere on an existing map of Rotterdam (or any other city). This is done using two mouse clicks (start and end) and the user can attach some basic properties to it. When satisfied, the user can add another bridge, assess this single scenario or compare all created scenarios.
 
 ![usecasediagram](http://library.willemvanopstal.nl/wp-content/uploads/2016/12/UseCaseDiagram.png)
 
-**Considerations**
-* Costs (bridge, additional infrastructure, shipping delays)
-* Accessibility between POI’s
-* Noise impact
-* Heritage
-* Creative opportunities
-* Ground types
+
 
 
 
