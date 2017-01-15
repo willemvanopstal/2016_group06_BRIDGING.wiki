@@ -1,1 +1,0 @@
-![Data Model Concept](https://lh3.googleusercontent.com/_jxSGg3PBjQCaoZVPeqrGLTJuLbWhXuuixW38krwZ-mbWOyyUQwwUTssKXoaEkqagkoPpgwv_WeWAWc=w2516-h1374-rw)
