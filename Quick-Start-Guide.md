@@ -24,7 +24,7 @@ Tested system; Quantum GIS 2.14.6
 4. Check the box ( 'Suppress attribute form pop-up after creation' )
 5. Save these settings   
 
-## Quick Start
+## Interface
 
 ### Introduction into the user interface (YouTube):
 [![Bridging Quickstart](https://img.youtube.com/vi/b--Rmc99k5o/0.jpg)](https://www.youtube.com/watch?v=b--Rmc99k5o)
@@ -70,3 +70,10 @@ Tested system; Quantum GIS 2.14.6
 
 **Changing bridge-geometry**
 
+0. ! When changing bridge-geometries, it's only possible to change all of them at once. You don't need to select a bridge.
+1. Go to the 'Bridges'-tab.
+2. Make sure a scenario is activated by checking the footer.
+3. Click 'Change Bridge Geometries' to start editing.
+4. Click a bridge in the map to highlight their start- and endpoints.
+5. Drag the points to a new location.
+6. When satisfied, click 'Save Bridge Geometry' to save your changes.
