@@ -50,7 +50,7 @@ To not disturb the analysis-tab, saving the results is done on another location.
 
 ****
 
-Under the settings-tab, the user can find some basic settings as well as the chart legend. Display options speak for themselves. The setup box contains the path to the working directory. Default it is set to the data folder in `\.qgis2\Bridging\data` but the user can edit it manually using the browsebutton. This path finally leads to the project files and QGIS project.  
+Under the settings-tab, the user can find some basic settings as well as the chart legend. Display options speak for themselves. The setup box contains the path to the working directory. Default it is set to the data folder in `\.qgis2\Bridging\data\Rotterdam` but the user can edit it manually using the browsebutton. This path finally leads to the project files and QGIS project. The 'Select City' button would select the working directry and opens the projectfiles and QGIS project immediately.  
 
 ![Settings](http://homepage.tudelft.nl/1a7r3/SettingsTab.PNG)
 
