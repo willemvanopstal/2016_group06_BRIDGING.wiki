@@ -17,11 +17,6 @@ The three other considerations - heritage, creative opportunities and ground typ
 
 After the total comparison, the best scenario is pinpointed. Though, extensive civil engineering is yet to be done. Also because the start-and endpoints may actually not be at the right place or not all relevant aspects are incorporated.
 
-## Goals
-* Provides the users a map-oriented (visual) way to interact with the system by manually suggesting the location of the new bridge.
-* Reduces errors while making a decision and increases speed in order to support a ‘good decision making’.
-* Logical and intuitive at the same time.
-* warnings heads-up
 
 ## Mockup
 
