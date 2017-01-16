@@ -39,6 +39,7 @@ The bridges-tab contains all information about the bridges within a given scenar
 *******
 
 The power of the analysis-tab is probably behind the one-button interface. If the user don't know what to do, the only thing he can do is click to start the analysis. There is some general info about the active scenario, and when analysis is finished, it shows the summarry of the result in an enabled groupbox. In a future release, it would also be possible to change analysis parameters and to display the results visually.  
+One big miss in this screen is a progressbar. There was simply no good option for it, but over all; no space on the older Macbook since they use other resolutions.   
 
 ![Analysis](http://homepage.tudelft.nl/1a7r3/AnalysisTab.PNG)
 
