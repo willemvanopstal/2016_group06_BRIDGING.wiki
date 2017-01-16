@@ -5,7 +5,7 @@
 
 > [2. Use Case](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/2.-Use-Case)  
 
-> [3. Human-System Interaction](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/3.-Human%5CSystem-Interaction)  
+> [3. User Interaction](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/3.-User-Interaction)  
 
 > [4. Data](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/4.-Data)  
 
