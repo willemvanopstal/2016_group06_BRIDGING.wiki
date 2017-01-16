@@ -17,4 +17,4 @@
 
 
 
-known issues
+[_known issues_](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/known-issues)
