@@ -4,7 +4,7 @@ You can download the latest release from the releases-tab on GitHub ( [click her
 
 ## Installation
 
-**Files** - [(YouTube Video)](https://www.youtube.com/watch?v=lv8h3nzirjw)
+>**Files** - [(YouTube Video)](https://www.youtube.com/watch?v=lv8h3nzirjw)
    
 1. Extract the 'Bridging.zip' archive onto your computer (e.g. Desktop)
 2. Deploy the plugin directory using the pb_tool or makefile
