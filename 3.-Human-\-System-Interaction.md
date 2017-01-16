@@ -18,8 +18,7 @@ The three other considerations - heritage, creative opportunities and ground typ
 After the total comparison, the best scenario is pinpointed. Though, extensive civil engineering is yet to be done. Also because the start-and endpoints may actually not be at the right place or not all relevant aspects are incorporated.
 
 
-## Mockup
+## Mockup of interface
 
-
-## Use Case
+And explaining why it is like this.
 
