@@ -44,6 +44,19 @@ Tested system; Quantum GIS 2.14.6
 3. You'll be redirected to the 'Bridges'-tab.
 3. In the footer, the active scenario is indicated.
 
+## Adding a new bridge to a scenario
+
+1. Make sure a scenario is activated by checking the footer.
+2. Click 'Create New Bridge' to insert a new bridge.
+3. Indicate the start- and endpoint of the bridge by clicking in the map.
+4. Insert the bridge by right-clicking in the map.
+5. If the attribute-form pops up, click 'OK'.
+6. The bridge is successfully added and is shown in the bridge-list.
+
+## Changing bridge-properties
+
+1. Make sure a scenario is activated by checking the footer.
+
 
 
 ## More instruction videos
