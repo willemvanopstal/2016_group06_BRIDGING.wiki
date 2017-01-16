@@ -30,6 +30,8 @@ The scenario-tab is left clean for a quick start of the project. There's not too
 The bridges-tab contains all information about the bridges within a given scenario. Ideally, this part was the same as for the POI-tab, but due to programming issues, this was simply not possible. We found a great solution, fitting each seperate function in a distinguishable groupbox.  
 ![Bridges](http://homepage.tudelft.nl/1a7r3/BridgesTab.PNG)
 
+*******
+
 The power of the analysis-tab is probably behind the one-button interface. If the user don't know what to do, the only thing he can do is click to start the analysis. There is some general info about the active scenario, and when analysis is finished, it shows the summarry of the result in an enabled groupbox. In a future release, it would also be possible to change analysis parameters and to display the results visually.  
 ![Analysis](http://homepage.tudelft.nl/1a7r3/AnalysisTab.PNG)
 
