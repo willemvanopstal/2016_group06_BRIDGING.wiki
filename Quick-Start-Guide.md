@@ -4,8 +4,6 @@ You can download the latest release from the releases-tab on GitHub ( [click her
 
 ## Installation
 
-Tested system; Quantum GIS 2.14.6
-
 **Files**   
 [YouTube Video](https://www.youtube.com/watch?v=lv8h3nzirjw)
    
