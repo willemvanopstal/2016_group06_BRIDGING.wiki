@@ -24,8 +24,12 @@ Special attention has been paid to display the interface correctly across differ
 
 ![Overview](http://homepage.tudelft.nl/1a7r3/Overview.PNG)  
 
+*****
+
 The scenario-tab is left clean for a quick start of the project. There's not too much choice and buttonlabels indicate properly what they do. The activated scenario is indicated in the (hidden) layers panel and in the footer of every tab.
 ![Scenarios](http://homepage.tudelft.nl/1a7r3/ScenarioTab.PNG)  
+
+*****
 
 The bridges-tab contains all information about the bridges within a given scenario. Ideally, this part was the same as for the POI-tab, but due to programming issues, this was simply not possible. We found a great solution, fitting each seperate function in a distinguishable groupbox.  
 ![Bridges](http://homepage.tudelft.nl/1a7r3/BridgesTab.PNG)
@@ -35,8 +39,15 @@ The bridges-tab contains all information about the bridges within a given scenar
 The power of the analysis-tab is probably behind the one-button interface. If the user don't know what to do, the only thing he can do is click to start the analysis. There is some general info about the active scenario, and when analysis is finished, it shows the summarry of the result in an enabled groupbox. In a future release, it would also be possible to change analysis parameters and to display the results visually.  
 ![Analysis](http://homepage.tudelft.nl/1a7r3/AnalysisTab.PNG)
 
+*****
+
 ![Save](http://homepage.tudelft.nl/1a7r3/SaveTab.PNG)
 
+****
+
+
 ![Settings](http://homepage.tudelft.nl/1a7r3/SettingsTab.PNG)
+
+*****
 
 ![Log](http://homepage.tudelft.nl/1a7r3/LogTab.PNG)
