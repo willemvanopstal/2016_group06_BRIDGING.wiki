@@ -7,7 +7,7 @@
 > ## **GEO1005 - 2016**  
 >   
 > **Group 6**  
-> _Bo Ma ?  
+> Bo Ma   
 > Nebras Salheb  
 > Willem van Opstal_   
 
