@@ -5,8 +5,8 @@ Welcome to the beautiful and near-perfect world of 'Bridging'. Bridging is a Qua
 
 Bridging's habitat is in the brainstorm session of a new project. For this release, Rotterdam is planning to host the World Expo 2025. The city needs additional infrastructure to reunite the two shores once separated by the Maas river. Bridging allows useful and different analyses with only a few clicks. It is designed to not interrupt the brainstorm session and makes it able for éveryone to conduct seemingly difficult analyses. While focus is kept on the actual task: brainstorm.  
 
-> `This plugin is developed for the course GEO1005-2016 at Delft University of Technology.` 
-
 > `january 17th 2017`
+
+> `This plugin is developed for the course GEO1005-2016 at Delft University of Technology.` 
 
 > `Authors: Bo Ma, Nebras Salheb, Willem van Opstal`
