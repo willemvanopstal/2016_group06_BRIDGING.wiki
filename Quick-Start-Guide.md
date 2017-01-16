@@ -27,7 +27,8 @@ Tested system; Quantum GIS 2.14.6
 ### Introduction into the user interface (YouTube):
 [![Bridging Quickstart](https://img.youtube.com/vi/b--Rmc99k5o/0.jpg)](https://www.youtube.com/watch?v=b--Rmc99k5o)
 
-** Launch plugin and open project
+**Launch plugin and open project**
+
 1. You can simply launch QGIS (2.14), reload the plugin and launch the plugin. If the installation was done correctly, everything you need automatically opens.
 2. If not, you could manually point a working directory containing the data and QGIS-project. ( Settings-tab > Set Working Directory > Select City to open the project )  
 
@@ -45,7 +46,7 @@ Tested system; Quantum GIS 2.14.6
 3. You'll be redirected to the 'Bridges'-tab.
 3. In the footer, the active scenario is indicated.
 
-** Adding a new bridge to a scenario **
+**Adding a new bridge to a scenario**
 
 0. Go to the 'Bridges'-tab.
 1. Make sure a scenario is activated by checking the footer.
@@ -55,7 +56,7 @@ Tested system; Quantum GIS 2.14.6
 5. If the attribute-form pops up, click 'OK'.
 6. The bridge is successfully added and is shown in the bridge-list.
 
-** Changing bridge-properties **
+**Changing bridge-properties**
 
 0. Go to the 'Bridges'-tab.
 1. Make sure a scenario is activated by checking the footer.
@@ -65,7 +66,9 @@ Tested system; Quantum GIS 2.14.6
 5. Save the properties by clicking 'Save Changes'
 6. Changes are saved and new properties are shown in the bridge-list.
 
-** Changing bridge-geometry **
+**Changing bridge-geometry**
+
+
 
 
 
