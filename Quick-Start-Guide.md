@@ -94,3 +94,11 @@ Tested system; Quantum GIS 2.14.6
 4. When completed, the summary-box is filled with the results.
 5. After changing the scenario, a new analysis should be started.
 6. You can find calculation-data in the workingdirectory (e.g.: \data\routes)
+
+**Save analysis results**
+
+0. Go to the 'Save Results'-tab.
+1. Make sure an analysed scenario is activated by checking the infobox.
+2. Choose a destination-file using the textbox, or browsebutton. The file should be a .txt-file.
+3. Click 'Save .txt' to export the results.
+4. After changing the scenario, a new analysis should be started and new results should be exported.
