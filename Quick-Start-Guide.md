@@ -77,3 +77,10 @@ Tested system; Quantum GIS 2.14.6
 4. Click a bridge in the map to highlight their start- and endpoints.
 5. Drag the points to a new location.
 6. When satisfied, click 'Save Bridge Geometry' to save your changes.
+
+**Delete a bridge from a scenario**
+
+0. Go to the 'Bridges'-tab.
+1. Make sure a scenario is activated by checking the footer.
+2. Select the bridge from the list you'd like to delete.
+3. Click 'Delete' to delete the bridge from the scenario.
