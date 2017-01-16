@@ -56,4 +56,7 @@ Under the settings-tab, the user can find some basic settings as well as the cha
 
 *****
 
+When the user won't get what they'd expected, they can check the log-tab. When some actions are done by the system, it will be displayed here and can be used for debugging.  
+
+
 ![Log](http://homepage.tudelft.nl/1a7r3/LogTab.PNG)
