@@ -32,7 +32,14 @@ Tested system; Quantum GIS 2.14.6
 **Launch plugin and open project**
 
 1. You can simply launch QGIS (2.14), reload the plugin and launch the plugin. If the installation was done correctly, everything you need automatically opens.
-2. If not, you could manually point a working directory containing the data and QGIS-project. ( Settings-tab > Set Working Directory > Select City to open the project )  
+2. If not, you could manually point a working directory containing the data and QGIS-project. ( Settings-tab > Set Working Directory > Select City to open the project ) 
+
+**Display settings**
+
+0. Go to the 'Settings'-tab.
+1. Here you can see the chart-legend and some basic settings.
+2. Under Display-options, you can choose which base-data needs to be shown.
+3. Simply check/uncheck the data you want to see.
 
 **Loading an existing scenario**  
 
