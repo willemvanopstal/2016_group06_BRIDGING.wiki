@@ -7,6 +7,7 @@ You can download the latest release from the releases-tab on GitHub ( [click her
 Tested system; Quantum GIS 2.14.6
 
 **Files**   
+[YouTube Video](https://www.youtube.com/watch?v=lv8h3nzirjw)
    
 1. Extract the 'Bridging.zip' archive onto your computer (e.g. Desktop)
 2. Deploy the plugin directory using the pb_tool or makefile
@@ -15,6 +16,7 @@ Tested system; Quantum GIS 2.14.6
 5. If not, manually copy/paste the extracted 'data.zip' into the plugin folder.   
    
 **QGIS**   
+[YouTube Video](https://www.youtube.com/watch?v=xpZtDsdXS74)
   
 1. Open Quantum GIS
 2. Go to your general options ( Settings > Options )
@@ -68,16 +70,3 @@ Tested system; Quantum GIS 2.14.6
 
 **Changing bridge-geometry**
 
-
-
-
-
-
-
-## More instruction videos
-
-### Download, extract and deploy the plugin (YouTube):
-[![Bridging Quickstart-Deploy](https://img.youtube.com/vi/lv8h3nzirjw/0.jpg)](https://www.youtube.com/watch?v=lv8h3nzirjw)   
-
-### Change the QGIS options (YouTube):
-[![Bridging Quickstart-Settings](https://img.youtube.com/vi/xpZtDsdXS74/0.jpg)](https://www.youtube.com/watch?v=xpZtDsdXS74)
