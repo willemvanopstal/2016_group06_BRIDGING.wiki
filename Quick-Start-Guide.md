@@ -22,7 +22,7 @@ You can download the latest release from the releases-tab on GitHub ( [click her
 
 ## Interface
 
-### Introduction into the user interface (YouTube):
+### Introduction into the user interface (video):
 [![Bridging Quickstart](https://img.youtube.com/vi/b--Rmc99k5o/0.jpg)](https://www.youtube.com/watch?v=b--Rmc99k5o)
 
 **Launch plugin and open project**
