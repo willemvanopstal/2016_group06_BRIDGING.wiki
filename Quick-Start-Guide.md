@@ -84,3 +84,13 @@ Tested system; Quantum GIS 2.14.6
 1. Make sure a scenario is activated by checking the footer.
 2. Select the bridge from the list you'd like to delete.
 3. Click 'Delete' to delete the bridge from the scenario.
+
+**Analyze a scenario**
+
+0. Go to the 'Analysis'-tab.
+1. Make sure a scenario is activated by checking the infobox. The amount of recognized bridges is also shown.
+2. Click 'Start Analysis' to start the analysis.
+3. It can take a while for the analysis to be done. You could follow the progress in the log-tab.
+4. When completed, the summary-box is filled with the results.
+5. After changing the scenario, a new analysis should be started.
+6. You can find calculation-data in the workingdirectory (e.g.: \data\routes)
