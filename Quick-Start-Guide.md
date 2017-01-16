@@ -30,13 +30,15 @@ Tested system; Quantum GIS 2.14.6
 1. You can simply launch QGIS (2.14), reload the plugin and launch the plugin. If the installation was done correctly, everything you need automatically opens.
 2. If not, you could manually point a working directory containing the data and QGIS-project. ( Settings > Set Working Directory > Select City to open the project )  
 
-**Loading an existing scenario**
+**Loading an existing scenario**  
+
 1. On the 'Scenario'-tab, pick a scenario from the combobox.
 2. Click 'Load Existing' to load and activate the corresponding scenario.
 3. You'll be redirected to the 'Bridges'-tab.
 4. In the footer, the active scenario is indicated.
 
-**Creating a new scenario**
+**Creating a new scenario**  
+
 1. On the 'Scenario'-tab, enter a name for your new scenario.
 2. Click 'Create New' to create, save, load and activate the new scenario.
 3. You'll be redirected to the 'Bridges'-tab.
