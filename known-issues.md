@@ -14,4 +14,6 @@
 
 ### Functionality  
 
-When you have created a bridge in any scenario in the same session (session = not reloaded). You cannot change the properties of the last bridge in the table anymore. I don't know why yet, because it works properly before that.
+* When you have created a bridge in any scenario in the same session (session = not reloaded). You cannot change the properties of the last bridge in the table anymore. I don't know why yet, because it works properly before that.  
+
+* We'd like to add an progress bar for the analysis so the user knows something is happening in the background.
