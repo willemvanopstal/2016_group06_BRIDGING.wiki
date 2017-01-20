@@ -14,6 +14,10 @@ Which ideally will prevent the user from setting up a bridge in a location where
 
 Also, the nogo-areas should be taken into account during connecting the bridge (scenario-layer) to the existing road network. In a future stage, this connection would not be from endpoint to endpoint in a straight line, but is set up around a nogo-area.
 
+**Report**  
+The current version lacks a position of the bridges in the output. This should be an easy fix and will be implemented within the next release.  
+Next to that, ideally the output would result in a .pdf file. This pdf-file then contains some basic info, but also a terrain image of the bridges and an Google Streetview view on the location of the bridge. This will enhance the result also for artists involved in the process. The location and setting is then clear to assess the creative oppurtunities.
+
 ## Just some thoughts
 
 * We'd like to add a progress bar for the analysis so the user knows something is happening in the background.
@@ -21,3 +25,5 @@ Also, the nogo-areas should be taken into account during connecting the bridge (
 * Analyse construction area
 * Analyse the amount of affected residents
 * Take into account the priority of POIs
+* Show bottlenecks in existing situation
+* Implement terrain-image of the bridges into the output
