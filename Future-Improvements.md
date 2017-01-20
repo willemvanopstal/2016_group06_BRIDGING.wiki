@@ -16,7 +16,10 @@ Also, the nogo-areas should be taken into account during connecting the bridge (
 
 **Report**  
 The current version lacks a position of the bridges in the output. This should be an easy fix and will be implemented within the next release.  
-Next to that, ideally the output would result in a .pdf file. This pdf-file then contains some basic info, but also a terrain image of the bridges and an Google Streetview view on the location of the bridge. This will enhance the result also for artists involved in the process. The location and setting is then clear to assess the creative oppurtunities.
+Next to that, ideally the output would result in a .pdf file. This pdf-file then contains some basic info, but also a terrain image of the bridges and an Google Streetview view on the location of the bridge. This will enhance the result also for artists involved in the process. The location and setting is then clear to assess the creative oppurtunities.  
+
+**Validate input**  
+In the current release, input is not validated extensively since it's not part of the MVP. In future releases extended validation should be done. This is the case for simple input like numeric values, but also bridge-placing in a nogo-area. User should get a text-hint or pop-up if input is incorrect.  
 
 ## Just some thoughts
 
