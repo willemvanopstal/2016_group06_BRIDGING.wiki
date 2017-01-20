@@ -17,4 +17,6 @@
 
 
 
-[known issues](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/known-issues)
+[known issues](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/known-issues)  
+
+[future improvements](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/future-improvements)
