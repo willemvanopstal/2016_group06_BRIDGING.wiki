@@ -64,6 +64,7 @@ You can download the latest release from the releases-tab on GitHub ( [click her
 > 4. Insert the bridge by right-clicking in the map.
 > 5. If the attribute-form pops up, click 'OK'.
 > 6. The bridge is successfully added and is shown in the bridge-list.
+> 7. It has default properties. After adding the bridge, you can change properties and geometry.
 
 **Changing bridge-properties**
 
