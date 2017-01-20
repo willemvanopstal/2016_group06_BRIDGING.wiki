@@ -15,3 +15,5 @@
 ### Functionality  
 
 * When you have created a bridge in any scenario in the same session (session = not reloaded). You cannot change the properties of the last bridge in the table anymore. I don't know why yet, because it works properly before that.  
+
+* When a bridge is created, the log shows a lot of new bridges created. This is not the case, only one is. We don't know why the log reports multiple bridges.
