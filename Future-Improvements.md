@@ -1,5 +1,5 @@
 Due to time-restraints on the project, not every part of the concept could be incorporated in the prototype. Also, the prototype has some bugs we simply could not solve within this timeframe.  
-This section briefly discusses improvements which can be done in the future development of the project.
+This section briefly discusses improvements which can be done in the future development of the project. A lot of the improvements are already discusses in the section it belongs to.
 
 ## Future Functionalities
 
