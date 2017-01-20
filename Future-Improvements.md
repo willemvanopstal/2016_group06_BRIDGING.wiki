@@ -11,5 +11,8 @@ Which ideally will prevent the user from setting up a bridge in a location where
 
 Also, the nogo-areas should be taken into account during connecting the bridge (scenario-layer) to the existing road network. In a future stage, this connection would not be from endpoint to endpoint in a straight line, but is set up around a nogo-area.
 
-**Analysis Parameters** 
-This gives the option to change some of the analysis parameters for the user. This would be basic parameters to set importance or something. These settings will be 'hidden' because it's not that important to the unexperienced user.  
+
+
+
+
+* We'd like to add an progress bar for the analysis so the user knows something is happening in the background.
