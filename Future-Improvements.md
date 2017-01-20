@@ -8,3 +8,5 @@ Which ideally will give the option of adding or removing POIs or changing its pr
 
 **No go zones**  
 Which ideally will prevent the user from setting up a bridge in a location wherein an area which it is not suitable for construction. In the current version, Bridging only gives a virtual representation of this locations, but it is still allowed to place a bridge in there. 
+
+Also, the nogo-areas should be taken into account during connecting the bridge (scenario-layer) to the existing road network. In a future stage, this connection would not be from endpoint to endpoint in a straight line, but is set up around a nogo-area.
