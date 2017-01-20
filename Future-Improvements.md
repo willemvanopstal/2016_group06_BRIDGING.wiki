@@ -3,6 +3,9 @@ This section briefly discusses improvements which can be done in the future deve
 
 ## Future Functionalities
 
+**Analysis**  
+There's a lot to improve for the analysis. This is not covered in this section but in the "[Future Analysis](https://github.com/willemvanopstal/2016_group06_BRIDGING/wiki/5.2-Analysis-(future))"-section.
+
 **Editing POIs**  
 Which ideally will give the option of adding or removing POIs or changing its priority attribute. Thus changing its weight in the accessibility analysis. If functionality embedded, a benchmark for the accessibility should be conducted each time its changed.  
 
@@ -11,8 +14,10 @@ Which ideally will prevent the user from setting up a bridge in a location where
 
 Also, the nogo-areas should be taken into account during connecting the bridge (scenario-layer) to the existing road network. In a future stage, this connection would not be from endpoint to endpoint in a straight line, but is set up around a nogo-area.
 
+## Just some thoughts
 
-
-
-
-* We'd like to add an progress bar for the analysis so the user knows something is happening in the background.
+* We'd like to add a progress bar for the analysis so the user knows something is happening in the background.
+* Implement the attribute wheel
+* Analyse construction area
+* Analyse the amount of affected residents
+* Take into account the priority of POIs
